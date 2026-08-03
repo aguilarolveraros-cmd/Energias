@@ -1,0 +1,33 @@
+body{
+  color: blue;
+  background-color: rgb(255, 255, 164);
+}
+
+#hola{
+    width: 90.5%;
+    color: rgb(16, 13, 184);
+    background-color: #fdbc07;
+}
+
+.texto-hola{
+    font-family: cursive;
+    font-size: big;
+    color: #363fbe;
+ }
+
+.pepe{
+    width: 90.5%;
+    color: rgb(184, 13, 107);
+    background-color: rgb(223, 135, 235);
+}
+
+#holi{
+    width: 90.5%;
+    color: rgb(184, 13, 107);
+    background-color: rgb(223, 135, 235);
+}
+
+table {
+    width: 90%; 
+     height: 90px;
+}
